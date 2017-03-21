@@ -2,7 +2,7 @@ Welcome to the TotallyAwesomeShooter wiki!
 
 # Cahier des charges
 
-TotallyAwesomeShooter(TAS) est un jeu de plateforme / tir
+TotallyAwesomeShooter(TAS) est un jeu de plateforme / tir à la première personne
 
 ## Caractéristiques du personnage
 * Bouger (toujours en train de courrir)
