@@ -32,3 +32,5 @@ TotallyAwesomeShooter(TAS) est un jeu de plateforme / tir à la première person
 
 http://www.studica.com/blog/how-to-setup-github-with-unity-step-by-step-instructions
 
+# Concepts
+Vitesse des projectiles basée sur la vitesse du personnage
